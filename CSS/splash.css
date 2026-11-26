@@ -1,0 +1,224 @@
+/* ================================
+   FLAVORHUB SPLASH SCREEN
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #111111;
+    color: #F5EFE6;
+}
+
+
+/* ================================
+   SPLASH SCREEN
+================================ */
+
+.splash-screen {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #1d1d1d 0%,
+            #111111 55%,
+            #0b0b0b 100%
+        );
+}
+
+
+/* ================================
+   CONTENT
+================================ */
+
+.splash-content {
+    width: 90%;
+    max-width: 500px;
+
+    text-align: center;
+
+    animation: contentAppear 1.2s ease forwards;
+}
+
+
+/* ================================
+   BRAND MARK
+================================ */
+
+.brand-mark {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255, 107, 53, 0.5);
+    border-radius: 50%;
+
+    color: #FF6B35;
+    font-size: 34px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    box-shadow:
+        0 0 30px rgba(255, 107, 53, 0.12);
+
+    animation: markPulse 2s ease-in-out infinite;
+}
+
+
+/* ================================
+   LOGO TEXT
+================================ */
+
+.splash-content h1 {
+    font-size: clamp(38px, 7vw, 64px);
+
+    font-weight: 700;
+
+    letter-spacing: 6px;
+
+    line-height: 1;
+}
+
+.splash-content h1 span {
+    color: #FF6B35;
+}
+
+
+/* ================================
+   TAGLINE
+================================ */
+
+.splash-content p {
+    margin-top: 18px;
+
+    color: rgba(245, 239, 230, 0.65);
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+}
+
+
+/* ================================
+   LOADING LINE
+================================ */
+
+.loading-line {
+    width: 150px;
+    height: 2px;
+
+    margin: 32px auto 0;
+
+    background: rgba(245, 239, 230, 0.12);
+
+    overflow: hidden;
+}
+
+.loading-line span {
+    display: block;
+
+    width: 45%;
+    height: 100%;
+
+    background: #FF6B35;
+
+    animation: loading 2.3s ease-in-out forwards;
+}
+
+
+/* ================================
+   ANIMATIONS
+================================ */
+
+@keyframes contentAppear {
+
+    0% {
+        opacity: 0;
+        transform: translateY(15px) scale(0.98);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+@keyframes markPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.06);
+    }
+}
+
+
+@keyframes loading {
+
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(330%);
+    }
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 576px) {
+
+    .brand-mark {
+        width: 65px;
+        height: 65px;
+
+        font-size: 28px;
+
+        margin-bottom: 18px;
+    }
+
+    .splash-content h1 {
+        letter-spacing: 4px;
+    }
+
+    .splash-content p {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .loading-line {
+        width: 120px;
+    }
+}

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>FlavorHub - Food Details</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- Food Details CSS -->
+
+    <link rel="stylesheet"
+          href="../CSS/food-details.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =================================
+         NAVBAR
+    ================================= -->
+
+    <nav class="customer-navbar">
+
+        <div class="nav-logo">
+
+            <span>F</span>
+
+            <h2>
+                FLAVOR<span>HUB</span>
+            </h2>
+
+        </div>
+
+
+        <div class="nav-links">
+
+            <a href="home.html">
+                Home
+            </a>
+
+            <a href="foods.html">
+                Foods
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <button
+                id="logoutButton"
+                class="logout-button"
+                type="button">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- =================================
+         FOOD DETAILS MAIN
+    ================================= -->
+
+    <main class="food-details-page">
+
+
+        <!-- BACK BUTTON -->
+
+        <a href="foods.html"
+           class="back-button">
+            ← Back to Foods
+        </a>
+
+
+        <!-- FOOD DETAILS CARD -->
+
+        <section class="food-details-card">
+
+
+            <!-- FOOD IMAGE -->
+
+            <div class="details-image">
+
+                <img
+                    id="foodImage"
+                    src=""
+                    alt="Food Image">
+
+            </div>
+
+
+            <!-- FOOD INFORMATION -->
+
+            <div class="details-content">
+
+
+                <span
+                    id="foodCategory"
+                    class="food-category">
+                </span>
+
+
+                <h1 id="foodName">
+                </h1>
+
+
+                <div
+                    class="details-price"
+                    id="foodPrice">
+                </div>
+
+
+                <p
+                    id="foodDescription"
+                    class="food-description">
+                </p>
+
+
+                <div class="details-divider">
+                </div>
+
+
+                <div class="details-info">
+
+                    <div>
+
+                        <span>
+                            Category
+                        </span>
+
+                        <strong
+                            id="infoCategory">
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            Availability
+                        </span>
+
+                        <strong id="infoAvailability">
+                            Available
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BACK TO MENU -->
+
+                <button
+                    id="backToMenuButton"
+                    class="order-button"
+                    type="button">
+
+                    Back to Menu
+
+                </button>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =================================
+         FOOTER
+    ================================= -->
+
+    <footer class="customer-footer">
+
+        <span>
+            © 2026 FlavorHub
+        </span>
+
+        <span>
+            Fresh Taste. Premium Experience.
+        </span>
+
+    </footer>
+
+
+
+    <!-- Food Details JavaScript -->
+
+    <script src="../JS/food-details.js"></script>
+
+</body>
+
+</html>

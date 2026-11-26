@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FlavorHub | Manager Dashboard</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="../CSS/dashboard.css">
+</head>
+
+<body>
+
+    <!-- ==============================
+         MANAGER NAVBAR
+    =============================== -->
+    <nav class="manager-navbar">
+
+        <div class="nav-logo">
+            <span>F</span>
+
+            <div>
+                <h2>FLAVOR<span>HUB</span></h2>
+                <small>MANAGER PANEL</small>
+            </div>
+        </div>
+
+        <div class="nav-links">
+
+            <a href="dashboard.html" class="active">
+                Dashboard
+            </a>
+
+            <a href="foodForm.html">
+                Add Food
+            </a>
+
+            <a href="manage-foods.html">
+                Manage Foods
+            </a>
+
+            <button
+                type="button"
+                id="logoutButton"
+                class="logout-button"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ==============================
+         MAIN CONTENT
+    =============================== -->
+    <main class="dashboard-page">
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+
+            <div class="welcome-content">
+
+                <p class="section-label">
+                    MANAGER DASHBOARD
+                </p>
+
+                <h1>
+                    Welcome back,
+                    <span id="managerName">
+                        Manager.
+                    </span>
+                </h1>
+
+                <p class="welcome-description">
+                    Manage your restaurant food items,
+                    categories and availability from one place.
+                </p>
+
+            </div>
+
+            <div class="manager-profile">
+
+                <div class="profile-icon">
+                    M
+                </div>
+
+                <div>
+                    <p>Logged in as</p>
+                    <strong id="managerEmail">
+                        Manager
+                    </strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             STATISTICS
+        =============================== -->
+        <section class="stats-section">
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    01
+                </div>
+
+                <div>
+                    <p>Total Foods</p>
+                    <h2 id="totalFoods">0</h2>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    02
+                </div>
+
+                <div>
+                    <p>Categories</p>
+                    <h2 id="totalCategories">0</h2>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    03
+                </div>
+
+                <div>
+                    <p>Available</p>
+                    <h2 id="availableFoods">0</h2>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    04
+                </div>
+
+                <div>
+                    <p>Out of Stock</p>
+                    <h2 id="outOfStockFoods">0</h2>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             QUICK ACTIONS
+        =============================== -->
+        <section class="actions-section">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    QUICK ACTIONS
+                </p>
+
+                <h2>
+                    Manage FlavorHub
+                </h2>
+
+            </div>
+
+
+            <div class="action-grid">
+
+                <!-- Add Food -->
+                <a
+                    href="foodForm.html"
+                    class="action-card"
+                >
+
+                    <div class="action-number">
+                        01
+                    </div>
+
+                    <div class="action-content">
+
+                        <h3>
+                            Add New Food
+                        </h3>
+
+                        <p>
+                            Add a new food item with
+                            price, category, description
+                            and image.
+                        </p>
+
+                        <span>
+                            Add Food →
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Manage Foods -->
+                <a
+                    href="manage-foods.html"
+                    class="action-card"
+                >
+
+                    <div class="action-number">
+                        02
+                    </div>
+
+                    <div class="action-content">
+
+                        <h3>
+                            Manage Foods
+                        </h3>
+
+                        <p>
+                            View, edit and delete food
+                            items stored in FlavorHub.
+                        </p>
+
+                        <span>
+                            Manage Foods →
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Customer Menu -->
+                <a
+                    href="../Customer/foods.html"
+                    class="action-card"
+                >
+
+                    <div class="action-number">
+                        03
+                    </div>
+
+                    <div class="action-content">
+
+                        <h3>
+                            View Food Menu
+                        </h3>
+
+                        <p>
+                            Open the customer food menu
+                            and preview available dishes.
+                        </p>
+
+                        <span>
+                            View Menu →
+                        </span>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             DASHBOARD NOTE
+        =============================== -->
+        <section class="dashboard-note">
+
+            <div class="note-line"></div>
+
+            <div>
+                <p class="section-label">
+                    FLAVORHUB
+                </p>
+
+                <h3>
+                    Good food starts with
+                    good management.
+                </h3>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==============================
+         FOOTER
+    =============================== -->
+    <footer class="manager-footer">
+
+        <p>
+            © 2026 FlavorHub
+        </p>
+
+        <span>
+            Manager Panel
+        </span>
+
+    </footer>
+
+
+    <!-- Dashboard JavaScript -->
+    <script src="../JS/dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,325 @@
+/* =================================
+   FLAVORHUB CATEGORIES PAGE
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background:
+        radial-gradient(
+            circle at 80% 20%,
+            #1d1d1d 0%,
+            #111111 45%,
+            #0b0b0b 100%
+        );
+    color: #F5EFE6;
+}
+
+
+/* =================================
+   NAVBAR
+================================= */
+
+.customer-navbar {
+    height: 70px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #111111;
+    border-bottom: 1px solid rgba(245, 239, 230, 0.08);
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-logo > span {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #FF6B35;
+    border-radius: 50%;
+    color: #FF6B35;
+    font-size: 15px;
+}
+
+.nav-logo h2 {
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+.nav-logo h2 span {
+    color: #FF6B35;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: rgba(245, 239, 230, 0.6);
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.25s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #FF6B35;
+}
+
+.logout-button {
+    padding: 8px 16px;
+    border: 1px solid rgba(255, 107, 53, 0.6);
+    background: transparent;
+    color: #FF6B35;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.logout-button:hover {
+    background: #FF6B35;
+    color: #111111;
+}
+
+
+/* =================================
+   MAIN PAGE
+================================= */
+
+.categories-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 0 35px;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+.categories-header {
+    text-align: center;
+}
+
+.section-label {
+    color: #FF6B35;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.categories-header h1 {
+    margin-top: 8px;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.1;
+    font-weight: 500;
+}
+
+.categories-header h1 span {
+    color: #FF6B35;
+}
+
+.categories-header p {
+    max-width: 520px;
+    margin: 12px auto 0;
+    color: rgba(245, 239, 230, 0.5);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   CATEGORY GRID
+================================= */
+
+.category-grid {
+    margin-top: 35px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+
+/* =================================
+   CATEGORY CARD
+================================= */
+
+.category-card {
+    min-height: 220px;
+    position: relative;
+    padding: 25px;
+    background: #181818;
+    border: 1px solid rgba(245, 239, 230, 0.08);
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 107, 53, 0.45);
+    background: #1b1b1b;
+}
+
+
+/* =================================
+   NUMBER
+================================= */
+
+.category-number {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    color: rgba(245, 239, 230, 0.15);
+    font-size: 30px;
+    font-weight: 500;
+}
+
+
+/* =================================
+   ICON
+================================= */
+
+.category-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 107, 53, 0.08);
+    border: 1px solid rgba(255, 107, 53, 0.25);
+    font-size: 23px;
+}
+
+
+/* =================================
+   CONTENT
+================================= */
+
+.category-content {
+    margin-top: 25px;
+}
+
+.category-content h2 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.category-content p {
+    max-width: 280px;
+    min-height: 38px;
+    margin-top: 8px;
+    color: rgba(245, 239, 230, 0.45);
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   CATEGORY BUTTON
+================================= */
+
+.category-button {
+    margin-top: 15px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #FF6B35;
+    font-family: inherit;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.category-button:hover {
+    text-decoration: underline;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+.customer-footer {
+    min-height: 45px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid rgba(245, 239, 230, 0.08);
+    color: rgba(245, 239, 230, 0.4);
+    font-size: 9px;
+}
+
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 900px) {
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 650px) {
+
+    .customer-navbar {
+        height: auto;
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .categories-page {
+        padding: 30px 0;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .category-card {
+        min-height: 200px;
+    }
+
+    .customer-footer {
+        padding: 12px 5%;
+        flex-direction: column;
+        gap: 3px;
+    }
+}

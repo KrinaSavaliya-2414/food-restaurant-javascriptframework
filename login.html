@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FlavorHub | Login</title>
+
+    <link rel="stylesheet" href="CSS/login.css">
+</head>
+
+<body>
+
+    <main class="login-page">
+
+        <div class="login-card">
+
+            <!-- Left Side -->
+            <section class="login-brand">
+
+                <div class="brand-icon">F</div>
+
+                <h1>FLAVOR<span>HUB</span></h1>
+
+                <p class="brand-tagline">
+                    Where Every Flavor Finds Its Place
+                </p>
+
+                <p class="brand-description">
+                    Discover delicious food, explore different cuisines
+                    and enjoy a seamless dining experience.
+                </p>
+
+            </section>
+
+
+            <!-- Right Side -->
+            <section class="login-form-section">
+
+                <div class="login-heading">
+                    <p class="small-title">WELCOME BACK</p>
+
+                    <h2>Login to FlavorHub</h2>
+
+                    <p>
+                        Enter your details to continue.
+                    </p>
+                </div>
+
+
+                <form id="loginForm" novalidate>
+
+                    <!-- Role -->
+                    <div class="form-group">
+
+                        <label>Login As</label>
+
+                        <div class="role-options">
+
+                            <label class="role-option active">
+                                <input
+                                    type="radio"
+                                    name="role"
+                                    value="customer"
+                                    checked
+                                >
+                                <span>Customer</span>
+                            </label>
+
+                            <label class="role-option">
+                                <input
+                                    type="radio"
+                                    name="role"
+                                    value="manager"
+                                >
+                                <span>Manager</span>
+                            </label>
+
+                        </div>
+
+                        <small
+                            id="roleError"
+                            class="error-message">
+                        </small>
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                        >
+
+                        <small
+                            id="emailError"
+                            class="error-message">
+                        </small>
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="form-group">
+
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <div class="password-box">
+
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                            >
+
+                            <button
+                                type="button"
+                                id="togglePassword"
+                                class="password-toggle">
+                                Show
+                            </button>
+
+                        </div>
+
+                        <small
+                            id="passwordError"
+                            class="error-message">
+                        </small>
+
+                    </div>
+
+
+                    <!-- Login Button -->
+                    <button
+                        type="submit"
+                        class="login-button">
+                        LOGIN
+                    </button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <script src="JS/login.js"></script>
+
+</body>
+</html>

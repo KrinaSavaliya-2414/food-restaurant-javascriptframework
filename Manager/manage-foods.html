@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FlavorHub | Manage Foods</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="../CSS/manage-foods.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="manager-navbar">
+
+        <div class="nav-logo">
+            <span>F</span>
+
+            <div>
+                <h2>FLAVOR<span>HUB</span></h2>
+                <small>MANAGER PANEL</small>
+            </div>
+        </div>
+
+        <div class="nav-links">
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="foodForm.html">
+                Add Food
+            </a>
+
+            <a href="manage-foods.html" class="active">
+                Manage Foods
+            </a>
+
+            <button
+                type="button"
+                id="logoutButton"
+                class="logout-button"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN -->
+    <main class="manage-page">
+
+        <section class="page-header">
+
+            <div>
+                <p class="section-label">
+                    FOOD MANAGEMENT
+                </p>
+
+                <h1>
+                    Manage <span>Foods.</span>
+                </h1>
+
+                <p class="page-description">
+                    View and manage all food items
+                    added to FlavorHub.
+                </p>
+            </div>
+
+            <a
+                href="foodForm.html"
+                class="add-food-button"
+            >
+                + Add New Food
+            </a>
+
+        </section>
+
+
+        <!-- FOOD COUNT -->
+        <section class="food-summary">
+
+            <p>
+                Total Food Items:
+                <strong id="foodCount">0</strong>
+            </p>
+
+        </section>
+
+
+        <!-- TABLE -->
+        <section class="table-section">
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>No.</th>
+
+                            <th>Food</th>
+
+                            <th>Category</th>
+
+                            <th>Price</th>
+
+                            <th>Availability</th>
+
+                            <th>Actions</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="foodTableBody">
+
+                        <!-- JavaScript will add rows here -->
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- EMPTY MESSAGE -->
+            <div
+                id="emptyMessage"
+                class="empty-message"
+            >
+
+                <div class="empty-icon">
+                    🍽
+                </div>
+
+                <h3>
+                    No Food Items Found
+                </h3>
+
+                <p>
+                    Start by adding your first food item.
+                </p>
+
+                <a href="foodForm.html">
+                    Add Food →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="manager-footer">
+
+        <p>
+            © 2026 FlavorHub
+        </p>
+
+        <span>
+            Manager Panel
+        </span>
+
+    </footer>
+
+
+    <script src="../JS/manage-foods.js"></script>
+
+</body>
+
+</html>

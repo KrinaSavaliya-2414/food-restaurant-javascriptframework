@@ -1,0 +1,51 @@
+FlavorHub/
+│
+├── index.html
+│      └── Splash Screen / Entry
+│
+├── login.html
+│      └── Login
+│
+├── customer/
+│   ├── home.html
+│   ├── foods.html
+│   ├── categories.html
+│   └── food-details.html
+│
+├── manager/
+│   ├── dashboard.html
+│   ├── foodForm.html
+│   ├── manage-foods.html
+│   └── edit-food.html
+│
+├── CSS/
+│   ├── style.css
+│   ├── login.css
+│   └── ...
+│
+├── JS/
+│   ├── script.js
+│   ├── login.js
+│   └── ...
+│
+├── FlavorHub Logo
+│
+└── JSF Project Manual
+
+
+                 FLAVORHUB
+                     │
+               Splash Screen
+                     │
+                   Login
+                     │
+             ┌───────┴───────┐
+             │               │
+         CUSTOMER          MANAGER
+             │               │
+       Customer UI       Manager UI
+             │               │
+       Browse Foods      Add New Food
+       Categories        Edit Food
+       Food Details      Delete Food
+       etc.              Manage Foods

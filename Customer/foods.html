@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>FlavorHub | Foods</title>
+
+    <link rel="stylesheet"
+          href="../CSS/foods.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="customer-navbar">
+
+        <div class="nav-logo">
+
+            <span>F</span>
+
+            <h2>
+                FLAVOR<span>HUB</span>
+            </h2>
+
+        </div>
+
+        <div class="nav-links">
+
+            <a href="home.html">
+                Home
+            </a>
+
+            <a href="foods.html" class="active">
+                Foods
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <button
+                type="button"
+                id="logoutButton"
+                class="logout-button">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="foods-page">
+
+        <!-- ================= HEADER ================= -->
+
+        <section class="foods-header">
+
+            <div>
+
+                <p class="section-label">
+                    FLAVORHUB MENU
+                </p>
+
+                <h1>
+                    Explore <span>Foods</span>
+                </h1>
+
+                <p class="header-description">
+                    Discover delicious dishes from different
+                    cuisines and find something perfect for you.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search food..."
+                    autocomplete="off">
+
+                <span>⌕</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CATEGORY FILTER ================= -->
+
+        <section class="filter-section">
+
+            <button
+                class="filter-button active"
+                data-category="All">
+                All
+            </button>
+
+            <button
+                class="filter-button"
+                data-category="Indian">
+                Indian
+            </button>
+
+            <button
+                class="filter-button"
+                data-category="Chinese">
+                Chinese
+            </button>
+
+            <button
+                class="filter-button"
+                data-category="Italian">
+                Italian
+            </button>
+
+            <button
+                class="filter-button"
+                data-category="Fast Food">
+                Fast Food
+            </button>
+
+            <button
+                class="filter-button"
+                data-category="Beverage">
+                Beverage
+            </button>
+
+            <button
+                class="filter-button"
+                data-category="Desserts">
+                Desserts
+            </button>
+
+        </section>
+
+
+        <!-- ================= VIEW ORDER ================= -->
+
+        <div style="
+            display: flex;
+            justify-content: flex-end;
+            margin: 18px 0 24px;
+        ">
+
+            <button
+                type="button"
+                id="viewOrderButton"
+                style="
+                    background: #FF6B35;
+                    color: #111111;
+                    border: none;
+                    border-radius: 12px;
+                    padding: 12px 24px;
+                    font-family: inherit;
+                    font-size: 14px;
+                    font-weight: 600;
+                    cursor: pointer;
+                    transition: 0.2s ease;
+                ">
+                View Order
+            </button>
+
+        </div>
+
+
+        <!-- ================= FOOD GRID ================= -->
+
+        <section
+            class="food-grid"
+            id="foodGrid">
+
+            <!-- Foods are loaded dynamically from API -->
+
+        </section>
+
+
+        <!-- ================= NO RESULTS ================= -->
+
+        <p
+            id="noResults"
+            class="no-results">
+
+            No food found.
+
+        </p>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="customer-footer">
+
+        <p>
+            © 2026 FlavorHub
+        </p>
+
+        <span>
+            Where Every Flavor Finds Its Place
+        </span>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="../JS/foods.js"></script>
+
+</body>
+
+</html>
